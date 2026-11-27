@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rana Skyfind — discover fashion, lifestyle and everyday essentials. Enquire and order on WhatsApp.">
+  <title>Rana Skyfind | Fashion, Lifestyle & Everyday Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">RS</span><span>RANA <b>SKYFIND</b><small>CURATED EVERYDAY FINDS</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="cart-button" id="cartToggle">Bag <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">THE EVERYDAY, ELEVATED</p>
+      <h1>Find your next<br><em>favourite thing.</em></h1>
+      <p class="hero-text">A considered collection of fashion, lifestyle and daily-use essentials — selected to make everyday living feel a little more special.</p>
+      <a class="gold-button" href="#shop">EXPLORE THE COLLECTION <span>↗</span></a>
+      <div class="hero-note"><span class="gold-dot"></span> New finds. Timeless style. Everyday value.</div>
+    </div>
+    <div class="hero-art">
+      <div class="art-frame"><div class="art-circle"></div><div class="art-label">THE<br>EDIT <span>NO. 01</span></div><div class="art-caption">STYLE YOUR EVERYDAY</div></div>
+      <div class="floating-tag">RANA<br><b>SKYFIND</b></div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><span>FASHION & STYLE</span><i>✦</i><span>LIFESTYLE PICKS</span><i>✦</i><span>DAILY ESSENTIALS</span><i>✦</i><span>PERSONAL SERVICE</span></section>
+
+  <section id="shop" class="section">
+    <div class="section-heading"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERY DAY</p><h2>Explore the collection</h2></div><p>Browse our sample catalogue and message us to check availability, colours and sizes.</p></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="All">All finds</button>
+      <button class="filter" data-category="Fashion">Fashion</button>
+      <button class="filter" data-category="Lifestyle">Lifestyle</button>
+      <button class="filter" data-category="Daily Use">Daily use</button>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="feature-band" id="about">
+    <div><p class="eyebrow">THE RANA SKYFIND WAY</p><h2>Thoughtful finds.<br><em>Easy everyday shopping.</em></h2></div>
+    <p>We bring together useful, stylish and everyday products in one place. Have something specific in mind? Tell us what you are looking for and we’ll help you find the right option.</p>
+  </section>
+
+  <section class="how-section">
+    <p class="eyebrow">SIMPLE AS THAT</p><h2>How to order</h2>
+    <div class="steps"><div><b>01</b><h3>Explore</h3><p>Browse the catalogue and add items to your bag.</p></div><div><b>02</b><h3>Enquire</h3><p>Send your selection to us on WhatsApp.</p></div><div><b>03</b><h3>Confirm</h3><p>We’ll confirm availability, final price and delivery details.</p></div></div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div><p class="eyebrow">LET'S CONNECT</p><h2>Looking for something<br><em>in particular?</em></h2><p>Send us an enquiry. We’d love to help you find it.</p></div>
+    <form id="enquiryForm">
+      <label>Your name<input required name="name" placeholder="Enter your name"></label>
+      <label>Phone number<input required name="phone" inputmode="tel" placeholder="Enter your phone number"></label>
+      <label>What are you looking for?<textarea required name="message" rows="3" placeholder="Tell us about the product you need"></textarea></label>
+      <button class="gold-button" type="submit">SEND ENQUIRY ON WHATSAPP ↗</button>
+    </form>
+  </section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">RS</span><span>RANA <b>SKYFIND</b><small>CURATED EVERYDAY FINDS</small></span></a><p>Fashion · Lifestyle · Everyday essentials</p><a href="https://wa.me/918532873090" target="_blank" rel="noopener">WhatsApp: +91 85328 73090</a><small>© <span id="year"></span> Rana Skyfind. All rights reserved.</small></footer>
+
+<div class="drawer-backdrop" id="backdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+  <div class="drawer-head"><h2>Your bag</h2><button id="closeCart" aria-label="Close bag">✕</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for a find.</p></div>
+  <div class="drawer-bottom"><div class="total-line"><span>Estimated total</span><b id="cartTotal">₹0</b></div><small>Final availability, pricing and delivery will be confirmed on WhatsApp.</small><button class="gold-button" id="checkout">ENQUIRE ON WHATSAPP ↗</button></div>
+</aside>
+<script src="script.js"></script>
+</body></html>
